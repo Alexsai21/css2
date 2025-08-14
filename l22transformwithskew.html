@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title> Transform With Skew </title>
+    <style type="text/css">
+        .container {
+            width: 1200px;
+            background-color: gray;
+            margin: 3rem 0;
+        }
+
+        .container .square {
+            width: 150px;
+            height: 50px;
+            background-color: red;
+            color: #fff;
+            font-size: 20px;
+
+            text-align: center;
+            line-height: 50px;
+
+            border-radius: 15px;
+
+            transition-property: transform;
+            transition-duration: .5s;
+            transition-timing-function: linear;
+        }
+
+        #skew:hover {
+            transform: skew(45deg);
+            transform: skew(-45deg);
+            /*transform: translate(100%); */
+        }
+
+        #skewx:hover {
+            transform: skewX(45deg);
+            /*  transform: translateX(-150px);
+            transform: translateX(100%); */
+        }
+
+        #skewy:hover {
+            transform: skewY(45deg);
+            transform: skewY(-45deg);
+        }
+
+        #skewxy:hover {
+            transform: skew(45deg, 0);
+            transform: skew(0, 45deg);
+            transform: skew(45deg, 20deg);
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div id="skew" class="square"> DIV 1 Skew X </div>
+    </div>
+
+    <div class="container">
+        <div id="skewx" class="square"> DIV 2 Skew X</div>
+    </div>
+
+    <div class="container">
+        <div id="skewy" class="square"> DIV 3 Skew Y</div>
+    </div>
+
+    <div class="container">
+        <div id="skewxy" class="square"> DIV 4 Skew X,Y</div>
+    </div>
+
+
+
+
+
+
+
+
+
+</body>
+
+
+</html>

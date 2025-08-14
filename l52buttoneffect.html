@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title> Button Effect</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" />
+    <style type="text/css">
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .btn {
+            background: linear-gradient(200deg, skyblue, pink);
+            /* background: none; */
+
+
+            font-size: 40px;
+
+            border: none;
+            border-radius: 40px;
+
+            padding: 20px;
+
+            cursor: pointer;
+
+            position: relative;
+
+            /*   overflow: hidden; */
+
+            transition: all 0.5s;
+        }
+
+        .btn::after {
+            content: "10%OFF";
+
+            background-color: orange;
+
+            font-size: 15px;
+
+            border-radius: 25px;
+            padding: 5px;
+
+            position: absolute;
+            left: 70%;
+            top: -10px;
+        }
+
+        .btn:hover::after {
+            background-color: red;
+            color: #fff;
+        }
+    </style>
+</head>
+
+<body>
+    <!--Emphasis Element-->
+    <button type="button" class="btn"> Add To Card</button>
+
+
+</body>
+
+
+</html>

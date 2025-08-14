@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title> Button Effect</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" />
+    <style type="text/css">
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .btn {
+            background: none;
+            color: #fff;
+            font-weight: 700;
+
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            border: none;
+
+            padding: 25px 80px;
+            margin: 0 20px;
+
+            cursor: pointer;
+
+            position: relative;
+
+        }
+
+        .download-btn {
+            background-color: slateblue;
+        }
+
+        .upload-btn {
+
+            background-color: rosybrown;
+        }
+
+        .btn::before {
+            content: "";
+            font-family: "Font Awesome 7 Free";
+
+            width: 60px;
+            height: 100%;
+            /* background-color: green; */
+            font-size: 100%;
+            line-height: 5;
+
+            position: absolute;
+            top: 0;
+            left: 0;
+
+        }
+
+        .download-btn::before {
+            content: "\f103";
+
+            background-color: skyblue;
+        }
+
+        .upload-btn::before {
+            content: "\f102";
+
+            background-color: blueviolet;
+        }
+
+        .download-btn:hover {
+            background-color: blue;
+        }
+
+        .upload-btn:hover {
+            background-color: violet;
+        }
+
+        .download-btn:active {
+            background-color: red;
+        }
+
+        .upload-btn:active {
+            background-color: green;
+        }
+    </style>
+</head>
+
+<body>
+
+    <button type="button" class="btn download-btn">Download Button</button>
+    <button type="button" class="btn upload-btn">Upload Button</button>
+
+
+
+
+
+
+
+
+</body>
+
+
+</html>

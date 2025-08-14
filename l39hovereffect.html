@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title> Hover Effect</title>
+    <style type="text/css">
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        button {
+            background: linear-gradient(40deg, red 40%, black 60%);
+            font-size: 40px;
+            border: 5px solid #000;
+
+            background-size: 5%;
+            color: #fff;
+
+            padding: 40px 80px;
+
+            position: relative;
+
+            transition: all 2s;
+
+            /*  transition: color 0.5s ease; */
+
+            /* overflow: hidden; */
+        }
+
+        button:hover {
+            color: red;
+            background-size: 6%;
+
+            background-position: center;
+        }
+    </style>
+</head>
+
+<body>
+
+
+
+    <button href="#" type="button">Hover Me</button>
+
+
+
+</body>
+
+
+</html>

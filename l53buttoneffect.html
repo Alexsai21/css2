@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title> Button Effect</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" />
+    <style type="text/css">
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .btn {
+            background-color: steelblue;
+            color: #fff;
+
+            font-size: 23px;
+
+            text-transform: uppercase;
+            border: none;
+
+            padding: 20px 40px;
+
+            cursor: pointer;
+
+            position: relative;
+
+            /*   overflow: hidden; */
+
+
+
+        }
+
+        .btn::before {
+            content: "";
+
+            width: 24px;
+            height: 24px;
+
+            /*  background-color: red; */
+
+            border-left: 2px solid steelblue;
+            border-top: 2px solid steelblue;
+
+
+            position: absolute;
+            left: -5px;
+            top: -5px;
+            transition: all 0.5s;
+
+        }
+
+        .btn::after {
+            content: "";
+
+            width: 24px;
+            height: 24px;
+
+            /*background-color: red; */
+
+            border-right: 2px solid steelblue;
+            border-bottom: 2px solid steelblue;
+
+
+            position: absolute;
+            right: -5px;
+            bottom: -5px;
+
+            transition: all 0.5s;
+        }
+
+        .btn:hover::before {
+            border-left: none;
+            border-right: 2px solid steelblue;
+            left: calc(100% - 21px);
+
+        }
+
+        .btn:hover::after {
+
+            right: calc(100% - 21px);
+            border-right: none;
+            border-left: 2px solid steelblue;
+
+        }
+    </style>
+</head>
+
+<body>
+    <!--Emphasis Element-->
+    <button type="button" class="btn">Hover Me</button>
+
+
+</body>
+
+
+</html>
